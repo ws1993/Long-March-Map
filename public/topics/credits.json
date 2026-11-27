@@ -1,0 +1,86 @@
+[
+  {
+    "key": "zunyi-site",
+    "caption": "遵义会议会址（遵义老城子尹路，原黔军柏辉章公馆）",
+    "title": "Zunyi Conference Site.jpg",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "credit": "Wikimedia Commons",
+    "files": [
+      "/topics/zunyi-site-1600.webp",
+      "/topics/zunyi-site-900.webp"
+    ]
+  },
+  {
+    "key": "zunyi-hall",
+    "caption": "会址内景一角（今遵义会议纪念馆陈列）",
+    "title": "Photograph of Otto Braun (Li De)'s Quarters in the Zunyi Conference Museum.jpg",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "credit": "Wikimedia Commons",
+    "files": [
+      "/topics/zunyi-hall-1600.webp",
+      "/topics/zunyi-hall-900.webp"
+    ]
+  },
+  {
+    "key": "liping-hall",
+    "caption": "黎平会议纪念馆（贵州黎平）",
+    "title": "Liping Conference Memorial Hall.jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "credit": "Rutger van der Maar / Wikimedia Commons",
+    "files": [
+      "/topics/liping-hall-1600.webp",
+      "/topics/liping-hall-900.webp"
+    ]
+  },
+  {
+    "key": "mao-1936",
+    "caption": "红军时期的毛泽东，埃德加·斯诺 1936 年摄于陕北保安",
+    "title": "1967-10 红军时期的毛泽东.jpg",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:1967-10_红军时期的毛泽东.jpg",
+    "credit": "Edgar Snow（公有领域）",
+    "files": [
+      "/topics/mao-1936-1600.webp",
+      "/topics/mao-1936-900.webp"
+    ]
+  },
+  {
+    "key": "jiajin-shan",
+    "caption": "夹金山（四川宝兴与小金之间，中央红军翻越的第一座大雪山）",
+    "title": "夹金山牦牛 - panoramio.jpg",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "credit": "Leeshan Chung / Wikimedia Commons",
+    "files": [
+      "/topics/jiajin-shan-1600.webp",
+      "/topics/jiajin-shan-900.webp"
+    ]
+  },
+  {
+    "key": "luding-bridge",
+    "caption": "泸定桥（四川泸定，大渡河铁索桥）",
+    "title": "Luding bridge.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "credit": "Rolf Mueller / Wikimedia Commons",
+    "files": [
+      "/topics/luding-bridge-1600.webp",
+      "/topics/luding-bridge-900.webp"
+    ]
+  },
+  {
+    "key": "grassland",
+    "caption": "热尔大坝草原（若尔盖—松潘间的沼泽草地）",
+    "title": "热尔大坝草原Rerdaba grassland - panoramio.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "credit": "landagent / Wikimedia Commons",
+    "files": [
+      "/topics/grassland-1600.webp",
+      "/topics/grassland-900.webp"
+    ]
+  }
+]

@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>长征专题 · 人物之最 · 重要会议</title>
+    <meta
+      name="description"
+      content="红军长征专题：人物之最、重要会议、文学作品与战役四个细分主题，以背景梳理、事件还原与细节解析逐层展开，地图作为阅读的参照而非主角。"
+    />
+  </head>
+  <body>
+    <header class="tp-topbar">
+      <div class="tp-brand">
+        <div class="tp-brand__star" aria-hidden="true">
+          <svg viewBox="0 0 24 24">
+            <path d="M12 2.4l2.7 5.9 6.4.8-4.7 4.4 1.2 6.3L12 16.8 6.4 19.8l1.2-6.3L2.9 9.1l6.4-.8z" />
+          </svg>
+        </div>
+        <div class="tp-brand__text">
+          <h1>红军长征 · 专题</h1>
+          <p>人物 · 会议 · 文学 · 战役 &nbsp;|&nbsp; 背景梳理 — 事件还原 — 细节解析</p>
+        </div>
+      </div>
+      <nav class="tp-topbar__actions">
+        <a class="tp-btn tp-btn--ghost" href="./index.html">← 回到长征地图</a>
+      </nav>
+    </header>
+
+    <div class="tp-shell">
+      <aside class="tp-rail">
+        <div class="tp-rail__head">专题<em>04</em></div>
+        <nav class="tp-nav" id="tp-topics"></nav>
+        <div class="tp-rail__head" id="tp-toc-title">本篇目录</div>
+        <nav class="tp-toc" aria-label="本篇目录">
+          <ul id="tp-toc"></ul>
+        </nav>
+        <p class="tp-rail__note">
+          每一条结论都带出处与置信度。标注「待考」「存疑」的地方，说明各资料口径不一——不把猜测写成史实，是这个项目的基本要求。
+        </p>
+      </aside>
+
+      <main class="tp-main" id="tp-main"></main>
+
+      <aside class="tp-aside">
+        <div class="tp-mapcard">
+          <div class="tp-mapcard__head">
+            <span>位置示意</span>
+            <a href="./index.html">长征地图 ↗</a>
+          </div>
+          <div class="tp-map" id="tp-map"></div>
+          <div class="tp-map-label" id="tp-map-label"></div>
+          <div class="tp-mapcard__meta" id="tp-map-meta">示意坐标 · 非测绘成果</div>
+        </div>
+        <div class="tp-credits" id="tp-credits"></div>
+      </aside>
+    </div>
+
+    <script type="module" src="/src/topics/main.ts"></script>
+  </body>
+</html>

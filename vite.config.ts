@@ -32,6 +32,11 @@ export default defineConfig({
     target: 'es2022',
     // maplibre 体积较大，单独分包，避免主包被拖慢
     rollupOptions: {
+      // 多页构建：主图（index.html）+ 专题（topics.html）
+      input: {
+        main: resolve(root, 'index.html'),
+        topics: resolve(root, 'topics.html'),
+      },
       output: {
         manualChunks: {
           maplibre: ['maplibre-gl'],
