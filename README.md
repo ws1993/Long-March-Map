@@ -20,6 +20,14 @@
 
 ## 看着它走
 
+<p align="center">
+  <a href="docs/videos/long-march-map-demo.mp4">
+    <img src="docs/screenshots/09-demo-video-poster.jpg" alt="演示视频：72 秒走完长征推演全景" width="100%">
+  </a>
+</p>
+
+*一段 72 秒的演播（1080p，约 11 MB，点封面播放）：镜头从总览里的四支队伍推进到战役级的双方态势，时间轴一路走过两年。*
+
 <img src="docs/screenshots/07-demo-timeline-progression.gif" alt="时间轴推进演示：路线随日期逐段点亮" width="100%">
 
 *按一次空格，十四个月开始流动：光点沿着路线前行，身后的实线是已经走过的路，前方淡线尚未抵达。*
