@@ -3,58 +3,98 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>长征专题 · 人物之最 · 重要会议</title>
+    <title>红军长征｜专题深读导播台</title>
     <meta
       name="description"
-      content="红军长征专题：人物之最、重要会议、文学作品与战役四个细分主题，以背景梳理、事件还原与细节解析逐层展开，地图作为阅读的参照而非主角。"
+      content="红军长征多维深读导播台：以二万五千里全局主线为参照，融合局部动态态势推演、双色调历史影像、折页追问透镜与一手档案证物切片。"
     />
+    <!-- 样式必须在 <head> 阻塞加载：若只靠 main.ts 里 import，模块执行前浏览器会先绘制裸 HTML，
+         表现为首帧样式丢失（FOUC）。与 index.html 的 `/src/style.css` link 保持一致。 -->
+    <link rel="stylesheet" href="/src/topics/topics.css" />
   </head>
   <body>
-    <header class="tp-topbar">
-      <div class="tp-brand">
-        <div class="tp-brand__star" aria-hidden="true">
-          <svg viewBox="0 0 24 24">
-            <path d="M12 2.4l2.7 5.9 6.4.8-4.7 4.4 1.2 6.3L12 16.8 6.4 19.8l1.2-6.3L2.9 9.1l6.4-.8z" />
-          </svg>
-        </div>
-        <div class="tp-brand__text">
-          <h1>红军长征 · 专题</h1>
-          <p>人物 · 会议 · 文学 · 战役 &nbsp;|&nbsp; 背景梳理 — 事件还原 — 细节解析</p>
-        </div>
-      </div>
-      <nav class="tp-topbar__actions">
-        <a class="tp-btn tp-btn--ghost" href="./index.html">← 回到长征地图</a>
-      </nav>
-    </header>
-
-    <div class="tp-shell">
-      <aside class="tp-rail">
-        <div class="tp-rail__head">专题<em>04</em></div>
-        <nav class="tp-nav" id="tp-topics"></nav>
-        <div class="tp-rail__head" id="tp-toc-title">本篇目录</div>
-        <nav class="tp-toc" aria-label="本篇目录">
-          <ul id="tp-toc"></ul>
-        </nav>
-        <p class="tp-rail__note">
-          每一条结论都带出处与置信度。标注「待考」「存疑」的地方，说明各资料口径不一——不把猜测写成史实，是这个项目的基本要求。
-        </p>
-      </aside>
-
-      <main class="tp-main" id="tp-main"></main>
-
-      <aside class="tp-aside">
-        <div class="tp-mapcard">
-          <div class="tp-mapcard__head">
-            <span>位置示意</span>
-            <a href="./index.html">长征地图 ↗</a>
+    <div class="tp-studio">
+      <header class="tp-topbar">
+        <div class="tp-brand">
+          <span class="tp-star" aria-hidden="true">
+            <svg viewBox="0 0 24 24">
+              <path d="M12 2.4l2.7 5.9 6.4.8-4.7 4.4 1.2 6.3L12 16.8 6.4 19.8l1.2-6.3L2.9 9.1l6.4-.8z" />
+            </svg>
+          </span>
+          <div class="tp-brand__text">
+            <h1>红军长征｜专题导播台</h1>
+            <span class="tp-brand__sub">折页追问透镜｜一手证物拉片</span>
           </div>
-          <div class="tp-map" id="tp-map"></div>
-          <div class="tp-map-label" id="tp-map-label"></div>
-          <div class="tp-mapcard__meta" id="tp-map-meta">示意坐标 · 非测绘成果</div>
         </div>
-        <div class="tp-credits" id="tp-credits"></div>
-      </aside>
+
+        <nav class="tp-tabs" id="tp-tabs" aria-label="专题分支"></nav>
+
+        <div class="tp-actions">
+          <button type="button" class="tp-btn pressable" id="btn-tp-matrix">维度矩阵</button>
+          <button type="button" class="tp-btn tp-btn--red pressable" id="btn-tp-archive">史料卷宗</button>
+          <a class="tp-btn" href="./index.html">返回主图沙盘</a>
+        </div>
+      </header>
+
+      <div class="tp-body">
+        <aside class="tp-macro" aria-label="二万五千里全局主线参照">
+          <div class="tp-macro__head">
+            <strong>全局主线</strong>
+            <em>示意坐标</em>
+          </div>
+          <div class="tp-macro__map">
+            <div id="tp-macro-map" class="tp-map-canvas"></div>
+          </div>
+          <div class="tp-nodes" id="tp-nodes" aria-label="全线关键节点"></div>
+          <div class="tp-elev">
+            <div class="tp-elev__head">
+              <span>海拔剖面</span>
+              <span class="num"><b id="tp-macro-prog">里程 24%</b> / <b id="tp-elev-now">880 m</b></span>
+            </div>
+            <svg id="tp-elev-svg" viewBox="0 0 226 40" role="img" aria-labelledby="tp-el-t tp-el-d">
+              <title id="tp-el-t">长征全线海拔起伏与当前幕位置</title>
+              <desc id="tp-el-d">展示瑞金出发经湘江、遵义、雪山草地至陕北的海拔曲线与当前播放游标</desc>
+            </svg>
+          </div>
+        </aside>
+
+        <main class="tp-stage">
+          <section class="tp-diptych" aria-label="局部态势与历史影像双联银幕">
+            <div class="tp-tactical">
+              <div id="tp-micro-map" class="tp-map-canvas"></div>
+              <span class="tp-zoom-chip" id="tp-zoom">局部态势 ×6.7</span>
+              <span class="tp-tagchip" id="tp-dim-chip">Ⅰ 背景梳理｜困局底牌</span>
+              <span class="tp-badge" id="tp-tac-badge">贵州黎平翘街 — 瓮安猴场</span>
+              <span class="tp-corners" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+            </div>
+
+            <div class="tp-photo">
+              <img id="tp-photo-a" class="tp-photo__img is-on" src="" alt="" decoding="async" />
+              <img id="tp-photo-b" class="tp-photo__img" src="" alt="" decoding="async" />
+              <span class="tp-photo__chip">历史影像｜双色调</span>
+              <div class="tp-kinetic">
+                <div class="tp-kinetic__big" id="tp-stat-big"></div>
+                <div class="tp-kinetic__sub" id="tp-stat-sub"></div>
+              </div>
+              <div class="tp-photo__cap" id="tp-photo-cap"></div>
+            </div>
+          </section>
+
+          <section class="tp-band-wrap" aria-label="本幕六个折页追问透镜">
+            <button type="button" class="tp-play pressable" id="tp-play"></button>
+            <div class="tp-band" id="tp-band" role="tablist" aria-label="六维折页透镜"></div>
+            <div id="tp-band-tools"></div>
+          </section>
+
+          <section class="tp-deck" id="tp-deck" aria-live="polite"></section>
+
+          <nav class="tp-strip" id="tp-strip" aria-label="分幕胶片缩略带"></nav>
+        </main>
+      </div>
     </div>
+
+    <aside class="tp-modal" id="tp-matrix-modal" aria-label="六维问题矩阵总览"></aside>
+    <aside class="tp-modal" id="tp-archive-modal" aria-label="全量史料卷宗与影像授权"></aside>
 
     <script type="module" src="/src/topics/main.ts"></script>
   </body>
