@@ -82,5 +82,53 @@
       "/topics/grassland-1600.webp",
       "/topics/grassland-900.webp"
     ]
+  },
+  {
+    "key": "zhou-doc-bag",
+    "caption": "周恩来长征期间使用的文件包（中国国家博物馆藏一级文物，随军携存政治局决议与作战电稿）",
+    "title": "周恩来长征文件包.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "credit": "Huanokinhejo / Wikimedia Commons",
+    "files": [
+      "/topics/zhou-doc-bag-1600.webp",
+      "/topics/zhou-doc-bag-900.webp"
+    ]
+  },
+  {
+    "key": "zhou-enlai",
+    "caption": "革命战争时期的周恩来（黎平会议与猴场跨年会议主持人）",
+    "title": "國共內戰時期周恩來.jpg",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:%E5%9C%8B%E5%85%B1%E5%85%A7%E6%88%B0%E6%99%82%E6%9C%9F%E5%91%A8%E6%81%A9%E4%BE%86.jpg",
+    "credit": "Wikimedia Commons（公有领域）",
+    "files": [
+      "/topics/zhou-enlai-1600.webp",
+      "/topics/zhou-enlai-900.webp"
+    ]
+  },
+  {
+    "key": "zhang-revolver",
+    "caption": "中革军委副参谋长张云逸长征时佩用的转轮手枪（1935 年 1 月 3 日赴江界河渡口督架竹排浮桥）",
+    "title": "张云逸长征转轮手枪.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "credit": "Huanokinhejo / Wikimedia Commons",
+    "files": [
+      "/topics/zhang-revolver-1600.webp",
+      "/topics/zhang-revolver-900.webp"
+    ]
+  },
+  {
+    "key": "zunyi-enlist-1935",
+    "caption": "1935 年 1 月红军突破乌江进占遵义后印发的号召群众参加红军布告（中国国家博物馆藏）",
+    "title": "1935遵义号召群众参军.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "credit": "Huanokinhejo / Wikimedia Commons",
+    "files": [
+      "/topics/zunyi-enlist-1935-1600.webp",
+      "/topics/zunyi-enlist-1935-900.webp"
+    ]
   }
 ]
