@@ -92,6 +92,43 @@ const MANIFEST = [
     credit: 'landagent / Wikimedia Commons',
     focus: 'attention',
   },
+  {
+    key: 'zhou-doc-bag',
+    title: 'File:周恩来长征文件包.jpg',
+    caption: '周恩来长征期间使用的文件包（中国国家博物馆藏一级文物，随军携存政治局决议与作战电稿）',
+    license: 'CC BY-SA 4.0',
+    licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0/',
+    credit: 'Huanokinhejo / Wikimedia Commons',
+    focus: 'attention',
+  },
+  {
+    key: 'zhou-enlai',
+    title: 'File:國共內戰時期周恩來.jpg',
+    caption: '革命战争时期的周恩来（黎平会议与猴场跨年会议主持人）',
+    license: 'Public domain',
+    licenseUrl: 'https://commons.wikimedia.org/wiki/File:%E5%9C%8B%E5%85%B1%E5%85%A7%E6%88%B0%E6%99%82%E6%9C%9F%E5%91%A8%E6%81%A9%E4%BE%86.jpg',
+    credit: 'Wikimedia Commons（公有领域）',
+    focus: 'attention',
+    rawOriginal: true,
+  },
+  {
+    key: 'zhang-revolver',
+    title: 'File:张云逸长征转轮手枪.jpg',
+    caption: '中革军委副参谋长张云逸长征时佩用的转轮手枪（1935 年 1 月 3 日赴江界河渡口督架竹排浮桥）',
+    license: 'CC BY-SA 4.0',
+    licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0/',
+    credit: 'Huanokinhejo / Wikimedia Commons',
+    focus: 'attention',
+  },
+  {
+    key: 'zunyi-enlist-1935',
+    title: 'File:1935遵义号召群众参军.jpg',
+    caption: '1935 年 1 月红军突破乌江进占遵义后印发的号召群众参加红军布告（中国国家博物馆藏）',
+    license: 'CC BY-SA 4.0',
+    licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0/',
+    credit: 'Huanokinhejo / Wikimedia Commons',
+    focus: 'attention',
+  },
 ];
 
 function proxyAlive() {
@@ -116,7 +153,8 @@ function download(item, useProxy) {
   if (existsSync(dest)) return dest;
   mkdirSync(RAW_DIR, { recursive: true });
   const encoded = encodeURIComponent(item.title);
-  const url = `https://commons.wikimedia.org/wiki/Special:FilePath/${encoded}?width=2400`;
+  const query = item.rawOriginal ? '' : '?width=2400';
+  const url = `https://commons.wikimedia.org/wiki/Special:FilePath/${encoded}${query}`;
   const args = ['-sSL', '--max-time', '120', '-A', 'LongMarchMap/0.1 (topic images)', '-o', dest];
   if (useProxy) args.push('-x', PROXY);
   args.push(url);
@@ -137,11 +175,11 @@ function grainPng(width, height, alpha = 16) {
 function vignetteSvg(width, height) {
   return Buffer.from(
     `<svg xmlns="http://www.w3.org/2000/svg" width="${width}" height="${height}">` +
-      `<defs><radialGradient id="v" cx="50%" cy="46%" r="76%">` +
-      `<stop offset="52%" stop-color="#ffffff" stop-opacity="1"/>` +
-      `<stop offset="100%" stop-color="#000000" stop-opacity="1"/>` +
-      `</radialGradient></defs>` +
-      `<rect width="100%" height="100%" fill="url(#v)"/></svg>`,
+    `<defs><radialGradient id="v" cx="50%" cy="46%" r="76%">` +
+    `<stop offset="52%" stop-color="#ffffff" stop-opacity="1"/>` +
+    `<stop offset="100%" stop-color="#000000" stop-opacity="1"/>` +
+    `</radialGradient></defs>` +
+    `<rect width="100%" height="100%" fill="url(#v)"/></svg>`,
   );
 }
 
@@ -149,12 +187,12 @@ function vignetteSvg(width, height) {
 function redWashSvg(width, height) {
   return Buffer.from(
     `<svg xmlns="http://www.w3.org/2000/svg" width="${width}" height="${height}">` +
-      `<defs><radialGradient id="r" cx="74%" cy="78%" r="62%">` +
-      `<stop offset="0%" stop-color="#e0443e" stop-opacity="0.30"/>` +
-      `<stop offset="60%" stop-color="#e0443e" stop-opacity="0.06"/>` +
-      `<stop offset="100%" stop-color="#e0443e" stop-opacity="0"/>` +
-      `</radialGradient></defs>` +
-      `<rect width="100%" height="100%" fill="url(#r)"/></svg>`,
+    `<defs><radialGradient id="r" cx="74%" cy="78%" r="62%">` +
+    `<stop offset="0%" stop-color="#e0443e" stop-opacity="0.30"/>` +
+    `<stop offset="60%" stop-color="#e0443e" stop-opacity="0.06"/>` +
+    `<stop offset="100%" stop-color="#e0443e" stop-opacity="0"/>` +
+    `</radialGradient></defs>` +
+    `<rect width="100%" height="100%" fill="url(#r)"/></svg>`,
   );
 }
 
